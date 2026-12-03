@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#29253f">
+  <meta name="description" content="Ressource publique IPC fondée sur les textes officiels relatifs au droit à l’aide à mourir et à l’accompagnement et aux soins palliatifs.">
+  <title>Fin de vie · Textes officiels et procédures · IPC</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <aside class="legal-warning" aria-labelledby="warning-title">
+    <div class="legal-warning__icon" aria-hidden="true">i</div>
+    <div>
+      <p class="legal-warning__label" id="warning-title">À lire avant toute consultation</p>
+      <p><strong>Cette ressource peut comporter des erreurs, des omissions ou ne pas refléter une modification très récente.</strong> Elle présente une synthèse documentaire des textes et sources officielles cités. Elle ne se substitue ni aux textes publiés au Journal officiel et sur Légifrance, ni à un avis juridique, médical ou institutionnel. Vérifiez systématiquement la version en vigueur des sources.</p>
+    </div>
+  </aside>
+
+  <header class="hero">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">Ressource IPC · Consultation libre</p>
+        <h1>Fin de vie <span>Textes officiels<br class="hero__break"> et procédures</span></h1>
+        <p class="hero__lead">Consultez les textes français sur l’aide à mourir et sur l’accompagnement et les soins palliatifs.</p>
+        <p class="hero__date">Sources vérifiées le <time datetime="2026-12-03">3 décembre 2026</time></p>
+      </div>
+      <nav class="hero-topics" aria-label="Accès rapides">
+        <a class="topic-link topic-link--aid" href="#conditions">
+          <span class="topic-link__law">Aide à mourir</span>
+          <strong>Qui peut demander l’aide à mourir&nbsp;?</strong>
+        </a>
+        <a class="topic-link topic-link--aid" href="#demande">
+          <span class="topic-link__law">Aide à mourir</span>
+          <strong>Comment se déroule une demande&nbsp;?</strong>
+        </a>
+        <a class="topic-link topic-link--pall" href="#palliatifs">
+          <span class="topic-link__law">Soins palliatifs</span>
+          <strong>Qui peut bénéficier des soins palliatifs&nbsp;?</strong>
+        </a>
+        <div class="hero-topics__links">
+          <a href="#situation">Point juridique</a>
+          <a href="#sources">Sources officielles</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <details class="mobile-toc">
+    <summary>Sommaire de la page</summary>
+    <nav aria-label="Sommaire mobile">
+      <a href="#situation">Point juridique</a>
+      <a href="#conditions">Conditions d’accès</a>
+      <a href="#demande">Déroulé légal d’une demande</a>
+      <a href="#acteurs">Rôles et acteurs</a>
+      <a href="#palliatifs">Accompagnement et soins palliatifs</a>
+      <a href="#legislatif">Procédure législative</a>
+      <a href="#sources">Sources officielles</a>
+      <a href="#questions">Boîte à questions</a>
+    </nav>
+  </details>
+
+  <div class="page-layout">
+    <aside class="sidebar" aria-label="Navigation dans la page">
+      <p class="sidebar__title">Dans cette page</p>
+      <nav class="toc" id="desktopToc">
+        <a href="#situation">Point juridique</a>
+        <a href="#conditions">Conditions d’accès</a>
+        <a href="#demande">Déroulé légal d’une demande</a>
+        <a href="#acteurs">Rôles et acteurs</a>
+        <a href="#palliatifs">Accompagnement et soins palliatifs</a>
+        <a href="#legislatif">Procédure législative</a>
+        <a href="#sources">Sources officielles</a>
+        <a href="#questions">Boîte à questions</a>
+      </nav>
+    </aside>
+
+    <main id="contenu" tabindex="-1">
+      <section class="section" id="situation" aria-labelledby="situation-title">
+        <div class="section-heading">
+          <p class="eyebrow">Situation au 3 décembre 2026</p>
+          <h2 id="situation-title">Deux lois promulguées et en vigueur</h2>
+        </div>
+
+        <div class="status-grid">
+          <article class="status-card status-card--aid">
+            <div class="status-card__topline">
+              <span class="status-pill">En vigueur</span>
+              <span>Depuis le 20 août 2026</span>
+            </div>
+            <h3>Droit à l’aide à mourir</h3>
+            <p><strong><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054706877">Loi n° 2026-794 du 18 août 2026</a></strong>, publiée au Journal officiel du 19 août 2026. Le Conseil constitutionnel l’a déclarée conforme sous trois réserves d’interprétation dans sa <a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054707698">décision du 14 août 2026</a>.</p>
+            <div class="application-status">
+              <h4>Textes d’application de l’aide à mourir</h4>
+              <p>L’<a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711089">article L. 1111-12-11</a> prévoit un décret en Conseil d’État sur les modalités de la procédure.</p>
+              <p>La <a href="https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE18119">réponse ministérielle du 17 novembre 2026</a> indique que le projet est en cours de rédaction. Aucun décret correspondant n’a été identifié dans les sources officielles consultées le <time datetime="2026-12-03">3 décembre 2026</time>.</p>
+            </div>
+            <ul class="fact-list">
+              <li>Les <a href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/">articles L. 1111-12-1 à L. 1111-12-13</a> du code de la santé publique encadrent ce droit.</li>
+              <li>La HAS a adopté le 18 novembre 2026 une <a href="https://www.has-sante.fr/upload/docs/application/pdf/2026-11/dir2/dc_2026_0213_sbp_reco595_substances_letales_cd_2026_11_18_vd.pdf">recommandation</a> sur les substances et leurs conditions d’administration ; le document publié porte la mention « en attente d’endossement ».</li>
+            </ul>
+            <div class="link-row">
+              <a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054706877">Lire la loi sur Légifrance</a>
+              <a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054707698">Lire la décision constitutionnelle</a>
+            </div>
+          </article>
+
+          <article class="status-card status-card--pall">
+            <div class="status-card__topline">
+              <span class="status-pill">En vigueur</span>
+              <span>Depuis le 28 mai 2026</span>
+            </div>
+            <h3>Accompagnement et soins palliatifs</h3>
+            <p><strong><a href="https://www.legifrance.gouv.fr/eli/loi/2026/5/26/2026-404/jo/texte">Loi n° 2026-404 du 26 mai 2026</a></strong>, publiée au Journal officiel du 27 mai 2026. Elle modifie notamment la définition légale de l’accompagnement et des soins palliatifs.</p>
+            <div class="application-status">
+              <h4>Textes d’application des soins palliatifs</h4>
+              <p>Le V de l’<a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054134391">article L. 1110-10-1</a> prévoit un décret sur le plan personnalisé d’accompagnement.</p>
+              <p>Aucun décret relatif à ce plan n’a été identifié dans les sources officielles consultées le <time datetime="2026-12-03">3 décembre 2026</time>. <a href="https://barometre.assemblee-nationale.fr/embedded/dossiers/DLR5L17N51672">Consulter le baromètre de l’Assemblée nationale</a>.</p>
+            </div>
+            <ul class="fact-list">
+              <li>Le texte final ne crée pas de droit opposable assorti d’un recours administratif.</li>
+              <li>Il prévoit une <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054133661">organisation territoriale</a> pilotée par les agences régionales de santé.</li>
+              <li>Il crée le <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054134391">plan personnalisé d’accompagnement</a>.</li>
+              <li>Il précise l’information de la personne, le rôle du médecin traitant et les règles relatives aux directives anticipées.</li>
+            </ul>
+            <div class="link-row">
+              <a href="https://www.legifrance.gouv.fr/eli/loi/2026/5/26/2026-404/jo/texte">Lire la loi sur Légifrance</a>
+              <a href="https://www.senat.fr/dossier-legislatif/ppl24-662.html">Voir le dossier du Sénat</a>
+            </div>
+          </article>
+        </div>
+
+        <aside class="clarity-note">
+          <strong>Portée de cette page</strong>
+          <p>Elle expose le cadre écrit des textes officiels. Elle ne décrit pas un protocole interne de l’IPC et ne conclut pas, à partir du seul état des textes réglementaires, sur la disponibilité pratique d’une procédure dans l’établissement.</p>
+        </aside>
+      </section>
+
+      <section class="section section--aid" id="conditions" aria-labelledby="conditions-title">
+        <div class="section-heading">
+          <p class="eyebrow">Droit à l’aide à mourir</p>
+          <h2 id="conditions-title">Conditions légales d’accès à l’aide à mourir</h2>
+          <p>Les cinq conditions fixées par l’<a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711039">article L. 1111-12-2 du code de la santé publique</a> sont cumulatives. Leur vérification relève de la procédure prévue par la loi.</p>
+        </div>
+
+        <ol class="criteria-list">
+          <li>
+            <span class="criteria-number">1</span>
+            <div><h3>Âge</h3><p>Être âgé d’au moins dix-huit ans.</p></div>
+          </li>
+          <li>
+            <span class="criteria-number">2</span>
+            <div><h3>Nationalité ou résidence</h3><p>Être de nationalité française ou résider en France de façon stable et régulière.</p></div>
+          </li>
+          <li>
+            <span class="criteria-number">3</span>
+            <div><h3>Affection</h3><p>Être atteint d’une affection grave et incurable engageant le pronostic vital, en phase avancée — processus irréversible avec aggravation affectant la qualité de vie — ou en phase terminale.</p></div>
+          </li>
+          <li>
+            <span class="criteria-number">4</span>
+            <div><h3>Souffrance liée à l’affection</h3><p>Présenter une souffrance réfractaire aux traitements, ou jugée insupportable par la personne lorsqu’elle a choisi de ne pas recevoir ou d’arrêter un traitement. Une souffrance psychologique seule ne permet pas l’accès.</p></div>
+          </li>
+          <li>
+            <span class="criteria-number">5</span>
+            <div><h3>Volonté</h3><p>Être apte à manifester une volonté libre et éclairée.</p></div>
+          </li>
+        </ol>
+
+        <div class="fact-grid">
+          <article class="fact-card">
+            <h3>Demande personnelle et actuelle</h3>
+            <p>La personne présente elle-même la demande. Les directives anticipées ne remplacent pas la manifestation actuelle d’une volonté libre et éclairée.</p>
+            <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711039">Article L. 1111-12-2</a>
+          </article>
+          <article class="fact-card">
+            <h3>Pas de téléconsultation</h3>
+            <p>La demande et sa confirmation ne peuvent pas être présentées en téléconsultation. Si la personne ne peut se déplacer, le médecin se rend auprès d’elle.</p>
+            <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711043">Article L. 1111-12-3, I</a>
+          </article>
+          <article class="fact-card">
+            <h3>Une seule demande à la fois</h3>
+            <p>Une même personne ne peut pas présenter simultanément plusieurs demandes.</p>
+            <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711043">Article L. 1111-12-3, I</a>
+          </article>
+          <article class="fact-card">
+            <h3>Discernement gravement altéré</h3>
+            <p>La loi exclut la reconnaissance d’une volonté libre et éclairée lorsque le discernement est gravement altéré pendant la démarche.</p>
+            <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">Article L. 1111-12-4</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--aid" id="demande" aria-labelledby="demande-title">
+        <div class="section-heading">
+          <p class="eyebrow">Droit à l’aide à mourir</p>
+          <h2 id="demande-title">Déroulé légal d’une demande</h2>
+          <p>Les étapes ci-dessous reprennent l’ordre prévu par le <a href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/">code de la santé publique</a>. Elles ne constituent ni un conseil individuel ni une procédure interne de l’IPC.</p>
+        </div>
+
+        <section class="deadline-summary" aria-labelledby="deadline-title">
+          <h3 id="deadline-title">Délais prévus par la loi</h3>
+          <dl class="deadline-row">
+            <div>
+              <dt>Dans les 15 jours</dt>
+              <dd>Le médecin notifie sa décision à compter de la formalisation de la demande.</dd>
+              <dd><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">Art. L. 1111-12-4, IV</a></dd>
+            </div>
+            <div>
+              <dt>Au moins 2 jours</dt>
+              <dd>La personne peut confirmer après ce délai, à compter de la notification de la décision.</dd>
+              <dd><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">Art. L. 1111-12-4, V</a></dd>
+            </div>
+            <div>
+              <dt>Plus de 3 mois</dt>
+              <dd>Le médecin réévalue la volonté si la confirmation ou la date fixée intervient plus de trois mois après la notification de la décision.</dd>
+              <dd><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">Art. L. 1111-12-4, V</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711058">Art. L. 1111-12-5, I</a></dd>
+            </div>
+            <div>
+              <dt>Dans les 2 jours</dt>
+              <dd>La personne chargée de la mesure de protection peut contester l’autorisation à compter de sa notification, dans le cas prévu par la loi.</dd>
+              <dd><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711084">Art. L. 1111-12-10</a></dd>
+            </div>
+          </dl>
+        </section>
+
+        <ol class="legal-steps">
+          <li>
+            <div class="step-marker"><span>01</span></div>
+            <div class="step-content">
+              <h3>Demande auprès d’un médecin</h3>
+              <p>La personne s’adresse à un médecin en activité qui n’est ni son parent, ni son allié, ni son conjoint, ni son concubin, ni son partenaire de PACS, ni son ayant droit.</p>
+              <div class="article-links"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711043">Art. L. 1111-12-3, I</a></div>
+            </div>
+          </li>
+          <li>
+            <div class="step-marker"><span>02</span></div>
+            <div class="step-content">
+              <h3>Information préalable</h3>
+              <p>Le médecin informe sur l’état de santé, son évolution, les traitements et les accompagnements disponibles. Il informe aussi sur les soins palliatifs, propose une orientation vers un psychologue ou un psychiatre, rappelle la possibilité de renoncer et explique les conditions et modalités de l’aide à mourir.</p>
+              <div class="article-links"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711043">Art. L. 1111-12-3, II</a></div>
+            </div>
+          </li>
+          <li>
+            <div class="step-marker"><span>03</span></div>
+            <div class="step-content">
+              <h3>Formalisation de la demande</h3>
+              <p>Après cette information, la demande est formalisée par écrit ou, si cela est impossible, par un mode d’expression adapté aux capacités de la personne.</p>
+              <div class="article-links"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711043">Art. L. 1111-12-3, III</a></div>
+            </div>
+          </li>
+          <li>
+            <div class="step-marker"><span>04</span></div>
+            <div class="step-content">
+              <h3>Vérification et réunion collégiale</h3>
+              <p>Le médecin vérifie l’ensemble des conditions. Pour les conditions relatives à l’affection, à la souffrance et à la volonté, il réunit un collège comprenant au minimum le médecin saisi, un médecin spécialiste indépendant et un auxiliaire médical ou un aide-soignant répondant aux conditions prévues par la loi.</p>
+              <div class="article-links"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">Art. L. 1111-12-4, I à III</a></div>
+            </div>
+          </li>
+          <li>
+            <div class="step-marker"><span>05</span></div>
+            <div class="step-content">
+              <h3>Décision du médecin</h3>
+              <p>Le collège éclaire l’examen ; il ne prend pas la décision. Le médecin saisi décide à l’issue de la procédure collégiale et notifie une décision motivée, oralement et par écrit, dans un délai maximal de quinze jours après la formalisation.</p>
+              <div class="article-links"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">Art. L. 1111-12-4, IV</a></div>
+            </div>
+          </li>
+          <li>
+            <div class="step-marker"><span>06</span></div>
+            <div class="step-content">
+              <h3>Réflexion et confirmation</h3>
+              <p>La personne peut confirmer sa demande après un délai d’au moins deux jours suivant la notification. Si la confirmation intervient plus de trois mois après la notification de la décision, le médecin réévalue le caractère libre et éclairé de la volonté, avec une nouvelle réunion collégiale si nécessaire.</p>
+              <div class="article-links"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">Art. L. 1111-12-4, V</a></div>
+            </div>
+          </li>
+          <li>
+            <div class="step-marker"><span>07</span></div>
+            <div class="step-content">
+              <h3>Modalités, prescription, date et lieu</h3>
+              <p>Le médecin explique l’action de la substance, fixe les modalités avec la personne, désigne le médecin ou l’infirmier accompagnant s’il ne remplit pas lui-même ce rôle et prescrit la préparation. La date et le lieu sont convenus avec le professionnel accompagnant. Si la date fixée se situe plus de trois mois après la notification de la décision, le médecin réévalue la volonté à l’approche de cette date.</p>
+              <div class="article-links"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">Art. L. 1111-12-4, VI et VIII</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711058">Art. L. 1111-12-5</a></div>
+            </div>
+          </li>
+          <li>
+            <div class="step-marker"><span>08</span></div>
+            <div class="step-content">
+              <h3>Vérification le jour prévu</h3>
+              <p>Le médecin ou l’infirmier vérifie à nouveau la volonté de la personne et l’absence de pression. L’auto-administration est le principe. Le professionnel n’administre la substance que si la personne est physiquement incapable de le faire.</p>
+              <div class="article-links"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711067">Art. L. 1111-12-7, I</a></div>
+            </div>
+          </li>
+          <li>
+            <div class="step-marker"><span>09</span></div>
+            <div class="step-content">
+              <h3>Report, renoncement ou arrêt</h3>
+              <p>La personne peut reporter ou renoncer à tout moment. La procédure prend aussi fin si les conditions ne sont plus remplies, si des pressions sont établies ou si la personne refuse l’administration.</p>
+              <div class="article-links"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711067">Art. L. 1111-12-7</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711076">Art. L. 1111-12-8</a></div>
+            </div>
+          </li>
+          <li>
+            <div class="step-marker"><span>10</span></div>
+            <div class="step-content">
+              <h3>Traçabilité, contrôle et recours</h3>
+              <p>Les actes sont enregistrés dans le système d’information prévu par la loi. La commission nationale exerce un contrôle a posteriori. Les contestations prévues par la loi relèvent du juge administratif.</p>
+              <div class="article-links"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711080">Art. L. 1111-12-9</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711084">Art. L. 1111-12-10</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711106">Art. L. 1111-12-13</a></div>
+            </div>
+          </li>
+        </ol>
+
+      </section>
+
+      <section class="section section--aid" id="acteurs" aria-labelledby="acteurs-title">
+        <div class="section-heading">
+          <p class="eyebrow">Responsabilités prévues par les textes</p>
+          <h2 id="acteurs-title">Rôles et acteurs</h2>
+          <p>Ce tableau ne crée aucun rôle supplémentaire. Il reprend les attributions expressément prévues par la loi et la décision constitutionnelle.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table role="table">
+            <caption>Acteurs de la procédure d’aide à mourir</caption>
+            <thead role="rowgroup">
+              <tr role="row"><th scope="col" role="columnheader">Acteur</th><th scope="col" role="columnheader">Ce que prévoit le texte</th><th scope="col" role="columnheader">Références</th></tr>
+            </thead>
+            <tbody role="rowgroup">
+              <tr role="row"><th scope="row" role="rowheader">Personne concernée</th><td role="cell">Présente, formalise et confirme la demande ; convient de la date et du lieu avec le professionnel ; peut reporter ou renoncer.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711043">L. 1111-12-3</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711076">L. 1111-12-8</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Médecin saisi</th><td role="cell">Informe, vérifie les conditions, réunit le collège, prend et notifie la décision, prescrit et peut mettre fin à la procédure.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711043">L. 1111-12-3</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">L. 1111-12-4</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Médecin spécialiste indépendant</th><td role="cell">Participe au collège ; il est spécialiste de la pathologie, extérieur au traitement et sans lien hiérarchique avec le médecin saisi.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">L. 1111-12-4, II</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Auxiliaire médical ou aide-soignant</th><td role="cell">Participe à la composition minimale du collège dans les conditions fixées par la loi.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">L. 1111-12-4, II</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Médecin ou infirmier accompagnant</th><td role="cell">Convient de la date et du lieu, coordonne avec la pharmacie, vérifie la volonté et l’absence de pression, surveille l’administration ou administre en cas d’incapacité physique.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711058">L. 1111-12-5</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711063">L. 1111-12-6</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711067">L. 1111-12-7</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Pharmacies</th><td role="cell">Préparent, transmettent ou délivrent la préparation dans le circuit légal. La réserve constitutionnelle protège la liberté de conscience des pharmaciens.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711063">L. 1111-12-6</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054707698">Décision, § 166</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Personne chargée d’une mesure de protection</th><td role="cell">Est informée, présente des observations qui doivent être prises en compte, reçoit la décision et dispose du recours prévu contre une autorisation.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">L. 1111-12-4</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711084">L. 1111-12-10</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054707698">Décision, § 121</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Personne de confiance ou proche</th><td role="cell">Son avis peut être recueilli uniquement à la demande de la personne concernée.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711050">L. 1111-12-4, II, 4°</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Haute Autorité de santé</th><td role="cell">Définit les substances concernées et élabore les recommandations de bonnes pratiques prévues par la loi.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/id/LEGIARTI000054711116/2026-08-20">CSS, L. 161-37</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Commission de contrôle et d’évaluation</th><td role="cell">Contrôle a posteriori, suit l’application, tient le registre des professionnels volontaires et peut saisir un ordre professionnel ou le procureur.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711106">L. 1111-12-13</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Juge administratif</th><td role="cell">Examine les contestations définies à l’article L. 1111-12-10 ; certains référés suspendent la procédure.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/#LEGIARTI000054711084">L. 1111-12-10</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Établissement</th><td role="cell">La loi encadre l’accès à la procédure dans les établissements. Un établissement privé peut refuser dans les conditions strictes de la réserve constitutionnelle du paragraphe 188.</td><td class="table-refs" role="cell"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054711095">L. 1111-12-12</a> <a class="article-ref" href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054707698">Décision, § 188</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <details class="legal-detail">
+          <summary>Les trois réserves du Conseil constitutionnel</summary>
+          <div>
+            <ol>
+              <li>Le médecin doit prendre en compte, dans sa décision, les observations de la personne chargée de la mesure de protection.</li>
+              <li>Les pharmaciens ne peuvent pas être contraints de participer à la préparation ou à la délivrance.</li>
+              <li>Un établissement privé peut refuser la réalisation dans ses locaux si elle est manifestement contraire à ses missions statutaires ou à son projet, à condition que d’autres établissements puissent répondre aux besoins locaux.</li>
+            </ol>
+            <a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054707698">Consulter la décision intégrale</a>
+          </div>
+        </details>
+      </section>
+
+      <section class="section section--pall" id="palliatifs" aria-labelledby="palliatifs-title">
+        <div class="section-heading">
+          <p class="eyebrow"><a href="https://www.legifrance.gouv.fr/eli/loi/2026/5/26/2026-404/jo/texte">Loi n° 2026-404 du 26 mai 2026</a></p>
+          <h2 id="palliatifs-title">Accompagnement et soins palliatifs</h2>
+          <p>La loi est entrée en vigueur le 28 mai 2026. <a href="https://barometre.assemblee-nationale.fr/embedded/dossiers/DLR5L17N51672">Suivre son application à l’Assemblée nationale</a>.</p>
+        </div>
+
+        <div class="palliative-grid">
+          <article class="feature-card feature-card--wide">
+            <h3>Personnes concernées et finalité</h3>
+            <p>L’accompagnement et les soins palliatifs s’adressent aux personnes de tout âge et de toute situation physique, mentale ou psychique, en souffrance du fait d’une ou plusieurs maladies graves, en particulier aux personnes approchant de la fin de leur vie.</p>
+            <p>À la demande de la personne, ils visent une prise en charge globale et de proximité afin de préserver la dignité, l’autonomie, la qualité de vie et le bien-être.</p>
+            <p class="feature-card__ref"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137437">Article L. 1110-10</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Contenu de la prise en charge</h3>
+            <ul>
+              <li>Prévention, évaluation et prise en charge des problèmes physiques.</li>
+              <li>Douleur et autres symptômes pénibles.</li>
+              <li>Souffrances psychiques et besoins sociaux ou spirituels.</li>
+              <li>Soutien psychologique et social des proches, y compris après le décès.</li>
+            </ul>
+            <p class="feature-card__ref"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137437">Article L. 1110-10</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Information de la personne</h3>
+            <p>La loi prévoit un livret accessible sur les droits, les possibilités de soins ambulatoires ou à domicile et l’enregistrement ou l’actualisation des directives anticipées dans l’espace numérique de santé.</p>
+            <p class="feature-card__ref"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137408">Article L. 1111-2</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Plan personnalisé d’accompagnement</h3>
+            <p>Il est proposé après l’annonce d’une affection grave, lors de l’aggravation d’une pathologie chronique ou au début d’une perte d’autonomie. Il part des besoins et volontés du patient et organise l’anticipation, la coordination et le suivi des prises en charge.</p>
+            <p class="small-note">Le paragraphe V renvoie ses modalités d’application à un décret.</p>
+            <p class="feature-card__ref"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054134391">Article L. 1110-10-1</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Organisation territoriale</h3>
+            <p>Les agences régionales de santé pilotent des organisations territoriales rassemblant les acteurs sanitaires, médico-sociaux et sociaux, les collectivités et les associations, avec un objectif de coordination et de proximité.</p>
+            <p class="feature-card__ref"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054133661">Article L. 1110-10-2</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Médecin traitant</h3>
+            <p>Le médecin généraliste de premier recours veille à l’information et à la prise en charge palliative. Si nécessaire, il assure le lien avec les structures spécialisées et peut solliciter l’hospitalisation à domicile.</p>
+            <p class="feature-card__ref"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137738">Article L. 4130-1</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Communication alternative</h3>
+            <p>Lorsqu’une personne majeure ne peut s’exprimer totalement ou partiellement, une communication alternative et améliorée doit être mise en place pour rechercher son consentement éclairé.</p>
+            <p class="feature-card__ref"><a class="article-ref" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054134528">Article L. 1111-6-2</a></p>
+          </article>
+        </div>
+
+        <aside class="clarity-note clarity-note--pall">
+          <strong>Disposition absente du texte final</strong>
+          <p>Le droit opposable aux soins palliatifs et la voie de recours administratif présents dans certaines versions parlementaires ont été supprimés. Ils ne doivent pas être présentés comme du droit en vigueur.</p>
+        </aside>
+      </section>
+
+      <section class="section" id="legislatif" aria-labelledby="legislatif-title">
+        <div class="section-heading">
+          <p class="eyebrow">Dates officielles</p>
+          <h2 id="legislatif-title">Procédure législative</h2>
+          <p>Les étapes ci-dessous distinguent l’adoption parlementaire, le contrôle constitutionnel, la promulgation, la publication et l’entrée en vigueur.</p>
+        </div>
+
+        <div class="history-grid">
+          <article class="history-card history-card--aid">
+            <h3>Droit à l’aide à mourir</h3>
+            <div class="link-row">
+              <a href="https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51670">Dossier à l’Assemblée nationale</a>
+              <a href="https://www.senat.fr/dossier-legislatif/ppl24-661.html">Dossier au Sénat</a>
+            </div>
+            <ol class="history-list">
+              <li><time datetime="2025-03-11">11 mars 2025</time><span><a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17b1100_proposition-loi">Dépôt de la proposition n° 1100</a>.</span></li>
+              <li><time datetime="2025-05-27">27 mai 2025</time><span><a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0122_texte-adopte-seance">Adoption en première lecture par l’Assemblée nationale</a>.</span></li>
+              <li><time datetime="2026-01-28">28 janvier 2026</time><span><a href="https://www.senat.fr/leg/tas25-043.html">Rejet par le Sénat</a>.</span></li>
+              <li><time datetime="2026-02-25">25 février 2026</time><span><a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0243_texte-adopte-seance">Adoption en deuxième lecture par l’Assemblée nationale</a>.</span></li>
+              <li><time datetime="2026-05-12">12 mai 2026</time><span><a href="https://www.senat.fr/leg/tas25-109.html">Rejet en deuxième lecture par le Sénat</a>.</span></li>
+              <li><time datetime="2026-06-02">2 juin 2026</time><span><a href="https://www.senat.fr/rap/l25-680/l25-680.html">Désaccord de la commission mixte paritaire</a>.</span></li>
+              <li><time datetime="2026-06-30">30 juin 2026</time><span><a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0323_texte-adopte-seance">Adoption en nouvelle lecture par l’Assemblée nationale</a>.</span></li>
+              <li><time datetime="2026-07-07">7 juillet 2026</time><span><a href="https://www.senat.fr/leg/tas25-156.html">Rejet par le Sénat après une question préalable</a>.</span></li>
+              <li><time datetime="2026-07-15">15 juillet 2026</time><span><a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0332_texte-adopte-seance">Adoption définitive par l’Assemblée nationale</a>.</span></li>
+              <li><time datetime="2026-08-14">14 août 2026</time><span><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054707698">Décision du Conseil constitutionnel, conformité sous trois réserves</a>.</span></li>
+              <li><time datetime="2026-08-18">18 août 2026</time><span><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054706877">Promulgation de la loi n° 2026-794</a>.</span></li>
+              <li><time datetime="2026-08-19">19 août 2026</time><span><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054706877">Publication au Journal officiel</a>.</span></li>
+              <li><time datetime="2026-08-20">20 août 2026</time><span>Entrée en vigueur.</span></li>
+            </ol>
+          </article>
+
+          <article class="history-card history-card--pall">
+            <h3>Accompagnement et soins palliatifs</h3>
+            <div class="link-row">
+              <a href="https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51672">Dossier à l’Assemblée nationale</a>
+              <a href="https://www.senat.fr/dossier-legislatif/ppl24-662.html">Dossier au Sénat</a>
+            </div>
+            <ol class="history-list">
+              <li><time datetime="2025-03-11">11 mars 2025</time><span><a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17b1102_proposition-loi">Dépôt de la proposition n° 1102</a>.</span></li>
+              <li><time datetime="2025-05-27">27 mai 2025</time><span><a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0121_texte-adopte-seance">Adoption en première lecture par l’Assemblée nationale</a>.</span></li>
+              <li><time datetime="2026-01-28">28 janvier 2026</time><span><a href="https://www.senat.fr/leg/tas25-044.html">Adoption avec modifications par le Sénat</a>.</span></li>
+              <li><time datetime="2026-02-25">25 février 2026</time><span><a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0242_texte-adopte-seance">Adoption avec modifications en deuxième lecture par l’Assemblée nationale</a>.</span></li>
+              <li><time datetime="2026-05-11">11 mai 2026</time><span><a href="https://www.senat.fr/leg/tas25-108.html">Adoption définitive par le Sénat</a>.</span></li>
+              <li><time datetime="2026-05-26">26 mai 2026</time><span><a href="https://www.legifrance.gouv.fr/eli/loi/2026/5/26/2026-404/jo/texte">Promulgation de la loi n° 2026-404</a>.</span></li>
+              <li><time datetime="2026-05-27">27 mai 2026</time><span><a href="https://www.legifrance.gouv.fr/eli/loi/2026/5/26/2026-404/jo/texte">Publication au Journal officiel</a>.</span></li>
+              <li><time datetime="2026-05-28">28 mai 2026</time><span>Entrée en vigueur.</span></li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="sources" aria-labelledby="sources-title">
+        <div class="section-heading">
+          <p class="eyebrow">Références contrôlables</p>
+          <h2 id="sources-title">Sources officielles</h2>
+          <p>Tous les liens renvoient vers des institutions publiques. La date affichée en haut de page indique la dernière vérification de cette synthèse.</p>
+        </div>
+
+        <div class="source-columns">
+          <div>
+            <h3>Droit à l’aide à mourir</h3>
+            <ul class="source-list">
+              <li><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054706877"><strong>Légifrance</strong><span>Loi n° 2026-794 du 18 août 2026</span></a></li>
+              <li><a href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000054709545/"><strong>Code de la santé publique</strong><span>Articles L. 1111-12-1 à L. 1111-12-13</span></a></li>
+              <li><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054707698"><strong>Conseil constitutionnel</strong><span>Décision n° 2026-910 DC du 14 août 2026</span></a></li>
+              <li><a href="https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51670"><strong>Assemblée nationale</strong><span>Dossier législatif complet</span></a></li>
+              <li><a href="https://www.senat.fr/dossier-legislatif/ppl24-661.html"><strong>Sénat</strong><span>Dossier législatif complet</span></a></li>
+              <li><a href="https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE18119"><strong>Assemblée nationale</strong><span>Réponse ministérielle du 17 novembre 2026 sur le décret en préparation</span></a></li>
+              <li><a href="https://www.has-sante.fr/upload/docs/application/pdf/2026-11/dir2/dc_2026_0213_sbp_reco595_substances_letales_cd_2026_11_18_vd.pdf"><strong>Haute Autorité de santé</strong><span>Décision d’adoption du 18 novembre 2026 (PDF)</span></a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Accompagnement et soins palliatifs</h3>
+            <ul class="source-list">
+              <li><a href="https://www.legifrance.gouv.fr/eli/loi/2026/5/26/2026-404/jo/texte"><strong>Légifrance</strong><span>Loi n° 2026-404 du 26 mai 2026</span></a></li>
+              <li><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137437"><strong>Code de la santé publique</strong><span>Article L. 1110-10</span></a></li>
+              <li><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054134391"><strong>Code de la santé publique</strong><span>Plan personnalisé d’accompagnement · Article L. 1110-10-1</span></a></li>
+              <li><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054133661"><strong>Code de la santé publique</strong><span>Organisation territoriale · Article L. 1110-10-2</span></a></li>
+              <li><a href="https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51672"><strong>Assemblée nationale</strong><span>Dossier législatif complet</span></a></li>
+              <li><a href="https://www.senat.fr/dossier-legislatif/ppl24-662.html"><strong>Sénat</strong><span>Dossier législatif complet</span></a></li>
+              <li><a href="https://barometre.assemblee-nationale.fr/embedded/dossiers/DLR5L17N51672"><strong>Assemblée nationale</strong><span>Baromètre de l’application de la loi</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section question-section" id="questions" aria-labelledby="questions-title">
+        <div class="question-copy">
+          <h2 id="questions-title">Une question sur les textes&nbsp;?</h2>
+          <p>Cet espace est réservé aux questions générales sur les textes présentés sur le site.</p>
+        </div>
+        <p class="contact-pending" id="contactPending">La boîte à questions ouvrira dès que l’adresse dédiée aura été renseignée.</p>
+        <form class="question-form" id="questionForm" hidden>
+          <label for="questionText">Votre question sur les textes</label>
+          <textarea id="questionText" name="question" rows="5" maxlength="1500" aria-describedby="questionPrivacy"></textarea>
+          <p class="privacy-note" id="questionPrivacy">Ne transmettez aucune donnée de santé ni information personnelle sensible.</p>
+          <button class="button button--dark" id="questionSubmit" type="submit" disabled>Préparer le courriel</button>
+          <p class="form-status">Ce bouton ouvre votre logiciel de messagerie. Le site ne conserve pas votre message.</p>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Fin de vie · Ressource publique IPC</strong>
+      <p>Synthèse documentaire vérifiée le 3 décembre 2026.</p>
+    </div>
+    <p>Cette ressource peut comporter des erreurs et ne se substitue pas aux textes officiels, à un avis juridique, médical ou institutionnel.</p>
+    <a class="back-to-top" href="#" aria-label="Revenir en haut">Haut de page</a>
+  </footer>
+</body>
+</html>
